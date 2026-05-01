@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Something Special For You 🎁</title>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div id="form-page">
+        <div class="mystery-tag">🎁 Something Special For You</div>
+
+        <h1 class="form-heading">
+            Tell first — <span>Then see!</span>
+        </h1>
+        <p class="form-sub">
+           Give some quick questions answers and get your surprise! 👀
+        </p>
+
+        <form id="mystery-form" action="https://formspree.io/f/xeervqyy" method="POST">
+            <div class="form-grid">
+
+                <div class="input-group full-width">
+                    <label>Your Name 👤</label>
+                    <input type="text" id="inp-name" name="name" placeholder="Apna poora naam likho...">
+                    <span class="error-msg" id="err-name">Naam toh batao! 😅</span>
+                </div>
+
+                <!-- <div class="input-group full-width">
+                    <label>Email Address 📧</label>
+                    <input type="email" id="inp-email" name="email" placeholder="example@gmail.com">
+                    <span class="error-msg" id="err-email">Sahi email daalo! 📧</span>
+                </div> -->
+
+                <div class="input-group">
+                    <label>Your Age 🎂</label>
+                    <input type="number" id="inp-age" name="age" placeholder="e.g. 22" min="1" max="120">
+                    <span class="error-msg" id="err-age">Umar batao!</span>
+                </div>
+
+                <div class="input-group">
+                    <label>Where are you from 📍</label>
+                    <input type="text" id="inp-place" name="place" placeholder="e.g. Mumbai...">
+                    <span class="error-msg" id="err-place">Jagah batao!</span>
+                </div>
+
+            </div>
+
+            <button type="submit" class="btn-submit" id="submit-btn">
+                Reveal My Surprise ✨
+            </button>
+        </form>
+
+    </div>
+
+    <div id="surprise-page">
+        <span class="emoji-big">🎂</span>
+        <h1 class="surprise-heading">
+            Happy Birthday
+            <span class="name-highlight" id="show-name"></span>
+        </h1>
+
+        <div class="gold-line"></div>
+
+        <div class="info-row">
+            <div class="info-card">
+                <span class="ic-emoji">🎂</span>
+                <div class="ic-label">Age</div>
+                <div class="ic-value" id="show-age">—</div>
+            </div>
+            <div class="info-card">
+                <span class="ic-emoji">📍</span>
+                <div class="ic-label">Place</div>
+                <div class="ic-value" id="show-place">—</div>
+            </div>
+            <div class="info-card">
+                <span class="ic-emoji">📧</span>
+                <div class="ic-label">Email</div>
+                <div class="ic-value" id="show-email" style="font-size:0.7rem">—</div>
+            </div>
+        </div>
+
+        <div class="surprise-msg" id="show-msg"></div>
+        <p class="from-msg">Made with 💛 by <span>Your Friend</span></p>
+    </div>
+
+   
+</body>
+
+</html>
